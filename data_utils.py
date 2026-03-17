@@ -15,6 +15,7 @@ def generate_plants(n: int, seed: int = 42) -> list[Plant]:
        Plant(
            name=rng.choice(PLANT_NAMES),
            price=round(rng.uniform(1.0, 500.0), 2),
+           age=rng.randint(1, 50),
            plant_id=i,
        )
        for i in range(n)
